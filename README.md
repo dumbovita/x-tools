@@ -4,8 +4,11 @@ Console scripts for cleaning up an X account. Works in any X language.
 
 | Script | Page | What it does |
 | --- | --- | --- |
-| `unlike.js` | `x.com/i/history/likes` | Removes your likes |
-| `delete-posts.js` | `x.com/<you>/with_replies` | Deletes your posts and replies |
+| [`unlike.js`](https://raw.githubusercontent.com/dumbovita/x-tools/main/unlike.js) | `x.com/i/history/likes` | Removes your likes |
+| [`delete-posts.js`](https://raw.githubusercontent.com/dumbovita/x-tools/main/delete-posts.js) | `x.com/<you>/with_replies` | Deletes your posts and replies |
+| [`unbookmark.js`](https://raw.githubusercontent.com/dumbovita/x-tools/main/unbookmark.js) | `x.com/i/bookmarks` | Removes your bookmarks |
+
+Click a script name to open it raw, then copy it.
 
 ## Usage
 
