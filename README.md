@@ -6,7 +6,7 @@ Console scripts for cleaning up an X account. Works in any X language.
 | --- | --- | --- |
 | [`unlike.js`](https://raw.githubusercontent.com/dumbovita/x-tools/main/unlike.js) | `x.com/i/history/likes` | Removes your likes |
 | [`delete-posts.js`](https://raw.githubusercontent.com/dumbovita/x-tools/main/delete-posts.js) | `x.com/<you>/with_replies` | Deletes your posts and replies |
-| [`unrepost.js`](https://raw.githubusercontent.com/dumbovita/x-tools/main/unrepost.js) | `x.com/<you>` | Undoes your reposts |
+| [`unrepost.js`](https://raw.githubusercontent.com/dumbovita/x-tools/main/unrepost.js) | `x.com/<you>/reposts` | Undoes your reposts |
 
 Click a script name to open it raw, then copy it.
 
