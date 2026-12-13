@@ -1,6 +1,6 @@
 # x-tools
 
-Console scripts for cleaning up an X account.
+Console scripts for cleaning up an X account. Works in any X language.
 
 | Script | Page | What it does |
 | --- | --- | --- |
@@ -12,12 +12,13 @@ Console scripts for cleaning up an X account.
 1. Open the page from the table and reload it.
 2. Open DevTools (F12), go to Console, paste the script and press Enter.
    Chrome may ask you to type `allow pasting` first.
-3. Keep the tab visible. Reload the page to stop.
+3. Progress shows in the tab title. Keep the tab visible.
+4. Reload the page to stop.
 
 ## Rate limits
 
-Both scripts watch X's responses. On a `429` or when the remaining quota is
-almost used up, they pause until X's reset time (or back off from 1 to 15
-minutes if X doesn't send one), then retry what failed.
-
-If you see repeated `rate limited` warnings, stop and try again a few hours later.
+The scripts pace themselves from X's responses. When X reports how many
+actions are left before its reset, they spread them evenly so the limit is
+never hit. Otherwise they slow down after each `429` and speed back up while
+things go well. If a limit is hit anyway, they pause until X's reset time
+(or 1 to 15 minutes) and retry what failed.
