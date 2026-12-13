@@ -17,8 +17,7 @@ Console scripts for cleaning up an X account. Works in any X language.
 
 ## Rate limits
 
-The scripts pace themselves from X's responses. They run at full speed while
-X reports plenty of actions left, and spread the last few until X's reset so
-the limit is not hit. Otherwise they slow down after each `429` and speed back up while
-things go well. If a limit is hit anyway, they pause until X's reset time
-(or 1 to 15 minutes) and retry what failed.
+The scripts do one action at a time and wait for X's answer before the next.
+X often reports a limit as a normal response with an error inside, not a
+`429`; both are caught. On a limit they pause until X's reset time (or 1 to 15
+minutes), show `paused until ...` in the tab title, and retry what failed.
